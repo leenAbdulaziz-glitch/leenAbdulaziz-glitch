@@ -1,6 +1,6 @@
 # Hi there, I'm Leen Addulaziz 🖳𓏲ּ𝄢
 
-### Computer Science Graduate | AI Enthusiast 𖤓˚࿔
+### Computer Science Graduate | AI Enthusiast 𓃮𖤓˚࿔
 
 ---
 
@@ -36,10 +36,12 @@
 
 ### ᯽ GitHub Stats
 ![Leen GitHub Stats](https://github-readme-stats.vercel.app/api?username=leenAbdulaziz-glitch&show_icons=true&theme=tokyonight)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leenAbdulaziz-glitch&layout=compact&theme=tokyonight)
 
 ---
 
 ### 🗁 Connect with me:
-[LinkedIn](https://www.linkedin.com/in/leen-abdulaziz-alm/) | [Email](almuflehleen@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/leen-abdulaziz-alm/) 
+- [Email](mailto:almuflehleen@gmail.com)
 
